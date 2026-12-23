@@ -2,134 +2,92 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Talyson Marques — Automação de processos com Python e IA generativa">
+  <img src="assets/banner-light.svg" width="100%" alt="Talyson Marques: automação de processos com Python e IA generativa">
 </picture>
 
-<br>
-
 <p align="center">
-  <a href="https://sandymarques.github.io/talyson-projects/"><img src="assets/contact/portfolio.svg" height="40" alt="Portfólio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/talysonmarques/"><img src="assets/contact/linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:talyson14marques@hotmail.com"><img src="assets/contact/email.svg" height="40" alt="E-mail"></a>&nbsp;
-  <a href="https://sandymarques.github.io/curriculo/"><img src="assets/contact/curriculo.svg" height="40" alt="Currículo"></a>
+  <br>
+  <a href="https://sandymarques.github.io/talyson-projects/"><b>Portfólio</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://sandymarques.github.io/curriculo/"><b>Currículo</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/talysonmarques/"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:talyson14marques@hotmail.com"><b>E‑mail</b></a>
 </p>
 
-<br>
+## Sobre
 
-## Sobre mim
-
-Sou analista na **Accenture Brasil** desde **novembro de 2020**, com foco em **automação e melhoria de processos**. No dia a dia, transformo rotinas manuais em fluxos automatizados com Python e planilhas avançadas, uso IA na análise de documentos e trabalho com cumprimento de SLAs.
+Sou Analista Administrativo na **Accenture Brasil** desde novembro de 2020, com foco em automação e melhoria de processos. Transformo rotinas manuais em fluxos automatizados com Python e planilhas avançadas e uso IA na análise de documentos, com SLAs a cumprir.
 
 Em projetos próprios, construo ferramentas com **IA generativa**: assistentes com RAG, automação de planilhas em linguagem natural e bots.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <p><b>💼 Experiência</b></p>
-      <p>Analista Administrativo na Accenture Brasil desde 2020.</p>
-    </td>
-    <td width="33%" valign="top">
-      <p><b>🎓 Formação</b></p>
-      <p>Tecnólogo em Redes de Computadores (SENAC-SP): Linux, TCP/IP e segurança de redes.</p>
-    </td>
-    <td width="33%" valign="top">
-      <p><b>📍 Disponibilidade</b></p>
-      <p>Praia Grande, SP. Aberto a trabalho remoto, híbrido ou presencial.</p>
-    </td>
-  </tr>
-</table>
+Moro em Praia Grande, SP, e estou aberto a oportunidades em regime remoto, híbrido ou presencial.
 
-## Projetos em destaque
+## Projetos
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/SandyMarques/Assistente-IA-com-RAG"><img src="assets/projects/assistente-rag.jpg" width="100%" alt="Interface do Assistente IA com RAG, com um documento de exemplo indexado"></a>
-      <h3>🧠 <a href="https://github.com/SandyMarques/Assistente-IA-com-RAG">Assistente IA com RAG</a></h3>
-      <p>Chat que responde com base nos seus documentos (PDF, TXT, CSV...) e cita a fonte e a página de cada trecho.</p>
-      <p><code>FastAPI</code> <code>LangChain</code> <code>ChromaDB</code> <code>Docker</code></p>
-      <p><sub>Tela real do app, com um documento de exemplo.</sub></p>
+      <h3><a href="https://github.com/SandyMarques/Assistente-IA-com-RAG">Assistente IA com RAG</a></h3>
+      <p>Chat que responde com base nos seus documentos (PDF, TXT, CSV e outros) e cita a fonte e a página de cada trecho.</p>
+      <p><sub>FastAPI · LangChain · ChromaDB · Docker</sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/SandyMarques/Automatizador-de-Planilhas-com-IA"><img src="assets/projects/automatizador-planilhas.jpg" width="100%" alt="Interface do Automatizador de Planilhas com a base de demonstração carregada"></a>
-      <h3>📊 <a href="https://github.com/SandyMarques/Automatizador-de-Planilhas-com-IA">Automatizador de Planilhas com IA</a></h3>
-      <p>Transforma pedidos em português em operações em planilhas Excel/CSV, com sandbox de execução e autocorreção.</p>
-      <p><code>Streamlit</code> <code>Pandas</code> <code>DeepSeek</code></p>
-      <p><sub>Tela real do app, com a base de demonstração.</sub></p>
+      <h3><a href="https://github.com/SandyMarques/Automatizador-de-Planilhas-com-IA">Automatizador de Planilhas com IA</a></h3>
+      <p>Transforma pedidos em português em operações em planilhas Excel e CSV, com execução em sandbox e autocorreção.</p>
+      <p><sub>Streamlit · Pandas · DeepSeek</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://sandymarques.github.io/talyson-projects/"><img src="assets/projects/portfolio.jpg" width="100%" alt="Página inicial do portfólio de Talyson Marques"></a>
-      <h3>🌐 <a href="https://sandymarques.github.io/talyson-projects/">Portfólio</a></h3>
-      <p>Site pessoal com projetos, blog e estudo de caso, publicado no GitHub Pages. <a href="https://github.com/SandyMarques/talyson-projects">Ver o código</a>.</p>
-      <p><code>HTML</code> <code>Tailwind</code> <code>JavaScript</code></p>
+      <a href="https://sandymarques.github.io/talyson-projects/caso-tapioca-delegusty.html"><img src="assets/projects/tapioca-delegusty.jpg" width="100%" alt="Página do estudo de caso Tapioca Delegusty"></a>
+      <h3><a href="https://sandymarques.github.io/talyson-projects/caso-tapioca-delegusty.html">Tapioca Delegusty</a></h3>
+      <p>Sistema de pedidos para uma tapiocaria: cardápio digital, pagamento por PIX, painel da loja, tela da cozinha, app do motoboy e atendente virtual no WhatsApp. O código é privado; o estudo de caso é público.</p>
+      <p><sub>React · TypeScript · Supabase · PostgreSQL · PWA</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://sandymarques.github.io/talyson-projects/caso-tapioca-delegusty.html"><img src="assets/projects/tapioca-delegusty.jpg" width="100%" alt="Página do estudo de caso Tapioca Delegusty"></a>
-      <h3>🥞 <a href="https://sandymarques.github.io/talyson-projects/caso-tapioca-delegusty.html">Estudo de caso: Tapioca Delegusty</a></h3>
-      <p>Sistema de pedidos para uma tapiocaria: cardápio digital, pagamento por PIX, painel da loja, tela da cozinha, app do motoboy e atendente virtual no WhatsApp.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code> <code>PWA</code></p>
-      <p><sub>Repositório privado; o estudo de caso é público. Telas com dados fictícios.</sub></p>
+      <a href="https://sandymarques.github.io/talyson-projects/"><img src="assets/projects/portfolio.jpg" width="100%" alt="Página inicial do portfólio de Talyson Marques"></a>
+      <h3><a href="https://sandymarques.github.io/talyson-projects/">Portfólio</a></h3>
+      <p>Site pessoal com projetos, blog e estudo de caso, publicado no GitHub Pages. <a href="https://github.com/SandyMarques/talyson-projects">Ver o código</a>.</p>
+      <p><sub>HTML · Tailwind CSS · JavaScript</sub></p>
     </td>
   </tr>
 </table>
 
+<sub>Capturas de telas reais, com dados de exemplo ou fictícios.</sub>
+
 ## Tecnologias
 
-**IA e dados**
+**IA e dados:** Python, LangChain, ChromaDB, Pandas, Excel
 
-<p>
-  <img src="assets/tech/python.svg" height="32" alt="Python">
-  <img src="assets/tech/langchain.svg" height="32" alt="LangChain">
-  <img src="assets/tech/chromadb.svg" height="32" alt="ChromaDB">
-  <img src="assets/tech/pandas.svg" height="32" alt="Pandas">
-  <img src="assets/tech/excel.svg" height="32" alt="Excel">
-</p>
+**Back-end e aplicações:** FastAPI, Streamlit, Supabase, JavaScript, HTML5, Tailwind CSS
 
-**Back-end e apps**
+**Infraestrutura e ferramentas:** Linux, Docker, Git, GitHub Actions, Vercel
 
-<p>
-  <img src="assets/tech/fastapi.svg" height="32" alt="FastAPI">
-  <img src="assets/tech/streamlit.svg" height="32" alt="Streamlit">
-  <img src="assets/tech/supabase.svg" height="32" alt="Supabase">
-  <img src="assets/tech/javascript.svg" height="32" alt="JavaScript">
-  <img src="assets/tech/html5.svg" height="32" alt="HTML5">
-  <img src="assets/tech/tailwind.svg" height="32" alt="Tailwind CSS">
-</p>
+## Formação
 
-**Infra e ferramentas**
+**Tecnólogo em Redes de Computadores**, SENAC-SP<br>
+Linux, TCP/IP e segurança de redes. Certificações intermediárias do curso:
 
-<p>
-  <img src="assets/tech/linux.svg" height="32" alt="Linux">
-  <img src="assets/tech/docker.svg" height="32" alt="Docker">
-  <img src="assets/tech/git.svg" height="32" alt="Git">
-  <img src="assets/tech/githubactions.svg" height="32" alt="GitHub Actions">
-  <img src="assets/tech/vercel.svg" height="32" alt="Vercel">
-</p>
+- Analista de Segurança de Redes de Computadores
+- Analista em Gestão e Planejamento de Redes de Segurança
+- Operador de Sistema de Computador
 
-## Formação e cursos
+**Excel Avançado e Análise de Dados**, SENAI-SP, 40h
 
-| Instituição | Formação |
-| :--- | :--- |
-| **SENAC-SP** | Graduação Tecnológica em Redes de Computadores |
-| **SENAC-SP** | Certificações intermediárias do curso: Analista de Segurança de Redes de Computadores · Analista em Gestão e Planejamento de Redes de Segurança · Operador de Sistema de Computador |
-| **SENAI-SP** | Excel Avançado e Análise de Dados (40h) |
-| **SENAI-SP** | Montagem e Manutenção de Microcomputadores (80h) |
+**Montagem e Manutenção de Microcomputadores**, SENAI-SP, 80h
 
-## Do blog
+## Artigos
 
-| Artigo | Tema |
-| :--- | :--- |
-| [Tapioca Delegusty: como organizei pedidos, cozinha e entrega em um só sistema](https://sandymarques.github.io/talyson-projects/blog.html#sistema-de-pedidos-tapioca-delegusty) | Sistemas web |
-| [Da planilha bagunçada ao relatório confiável: padronizando dados com Python](https://sandymarques.github.io/talyson-projects/blog.html#automacao-de-planilhas-com-python) | Automação |
-| [Além do Ctrl+F: como um assistente com RAG encontra respostas nos seus documentos](https://sandymarques.github.io/talyson-projects/blog.html#rag-e-busca-semantica-documentos) | IA generativa |
+- [Tapioca Delegusty: como organizei pedidos, cozinha e entrega em um só sistema](https://sandymarques.github.io/talyson-projects/blog.html#sistema-de-pedidos-tapioca-delegusty)
+- [Da planilha bagunçada ao relatório confiável: padronizando dados com Python](https://sandymarques.github.io/talyson-projects/blog.html#automacao-de-planilhas-com-python)
+- [Além do Ctrl+F: como um assistente com RAG encontra respostas nos seus documentos](https://sandymarques.github.io/talyson-projects/blog.html#rag-e-busca-semantica-documentos)
 
-<p align="right"><a href="https://sandymarques.github.io/talyson-projects/blog.html">Ver todos os artigos →</a></p>
+[Ver todos os artigos](https://sandymarques.github.io/talyson-projects/blog.html)
 
----
+## Contato
 
-<p align="center">
-  <b>Disponível para oportunidades em automação de processos e tecnologia.</b><br><br>
-  <sub>Vamos conversar? <a href="https://www.linkedin.com/in/talysonmarques/">LinkedIn</a> · <a href="mailto:talyson14marques@hotmail.com">talyson14marques@hotmail.com</a></sub>
-</p>
+Para conversar sobre automação de processos ou uma oportunidade, escreva para [talyson14marques@hotmail.com](mailto:talyson14marques@hotmail.com) ou me chame no [LinkedIn](https://www.linkedin.com/in/talysonmarques/).
